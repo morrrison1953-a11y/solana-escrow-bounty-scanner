@@ -1,0 +1,17 @@
+[project]
+name = "solana-escrow-bounty-scanner"
+version = "0.1.0"
+description = "Public read-only Solana SPL escrow verifier and bounty board anti-trap filter."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test*.py"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100

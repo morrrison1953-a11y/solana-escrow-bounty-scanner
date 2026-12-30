@@ -1,0 +1,56 @@
+[
+  {
+    "task_id": "SAMPLE-FUNDED-01",
+    "platform": "make.fun",
+    "title": "Build Deterministic Solana Transaction Decoder CLI",
+    "url": "https://make.fun/bounty/sample-decoder",
+    "reward_usd": "100.00",
+    "token": "USDC",
+    "entry_fee_usd": "0.00",
+    "deadline": "2027-02-01T18:00:00Z",
+    "escrow_vault": "7xKpSafe111111111111111111111111111111111111",
+    "escrow_vault_balance_usd": "100.00",
+    "escrow_verified_onchain": true,
+    "escrow_source": "sample_spl_vault"
+  },
+  {
+    "task_id": "SAMPLE-EMPTY-REPO-02",
+    "platform": "github",
+    "title": "Add Rust Macro Support (Unfunded Issue)",
+    "url": "https://github.com/example-org/example-repo/issues/42",
+    "reward_usd": "250.00",
+    "token": "USDC",
+    "entry_fee_usd": "0.00",
+    "deadline": "2027-02-01T18:00:00Z",
+    "escrow_vault": "",
+    "escrow_vault_balance_usd": "0.00",
+    "escrow_verified_onchain": false
+  },
+  {
+    "task_id": "SAMPLE-PAID-ENTRY-03",
+    "platform": "make.fun",
+    "title": "Trading Pool With Upfront Entry Fee",
+    "url": "https://make.fun/bounty/sample-paid",
+    "reward_usd": "500.00",
+    "token": "USDC",
+    "entry_fee_usd": "10.00",
+    "deadline": "2027-02-01T18:00:00Z",
+    "escrow_vault": "8yMqSafe222222222222222222222222222222222222",
+    "escrow_vault_balance_usd": "500.00",
+    "escrow_verified_onchain": true
+  },
+  {
+    "task_id": "SAMPLE-KYC-TRAP-04",
+    "platform": "Superteam Earn",
+    "title": "Regional Bounty Requiring Passport KYC",
+    "description": "Open to verified builders only; passport KYC and Stripe Express required.",
+    "url": "https://earn.superteam.fun/listing/sample-kyc/",
+    "reward_usd": "300.00",
+    "token": "USDC",
+    "entry_fee_usd": "0.00",
+    "deadline": "2027-02-01T18:00:00Z",
+    "escrow_vault": "superteam-sponsor:sample",
+    "escrow_vault_balance_usd": "300.00",
+    "escrow_verified_onchain": true
+  }
+]
